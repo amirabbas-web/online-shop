@@ -93,9 +93,6 @@ header a:hover {
 .price {
     font-size: 16px;
     font-weight: 500;
-    position: absolute;
-    left: 20px;
-    bottom: 20px;
 }
 
 .products {
@@ -141,6 +138,23 @@ header a:hover {
     background: rgba(0, 0, 0, 0.5);
 }
 
+
+.add-to-cart-btn2 {
+    padding: 5px;
+    font-size: 16px;
+    color: #fafafa;
+    text-decoration: none;
+    background: rgba(14, 88, 0, 1);
+    border: 2px solid rgba(14, 255, 0, 0.6);
+    border-radius: 9px;
+    font-weight: 400;
+}
+
+.add-to-cart-btn2:hover {
+    background: rgba(15, 88, 0, 0.411);
+}
+
+
 .product-box section p {
     font-size: 12px;
     margin: 0 10px;
@@ -152,7 +166,7 @@ a > img {
     margin-right: 5px;
 }
 a {
-    display: flex;
+    display: inline-flex;
     align-items: center;
 }
 
@@ -170,6 +184,12 @@ a {
     margin-left: 5px;
 }
 
+.tag.big {
+    font-weight: 500;
+    font-size: 20px;
+    margin: 5px;
+}
+
 .tag.red {
     border: 1px solid #ff000061;
     background: rgba(255, 0, 0, 0.05);
@@ -178,4 +198,61 @@ a {
 .tag.blue {
     border: 1px solid #0000ff61;
     background: rgba(0, 0, 255, 0.05);
+}
+
+.tag.green {
+    border: 1px solid rgba(17, 255, 0, 0.38);
+    background: rgba(17, 255, 0, 0.05);
+}
+
+
+.tag.yellow {
+    border: 1px solid rgba(255, 191, 0, 0.38);
+    background: rgba(255, 191, 0, 0.05);
+}
+
+
+.product-detail-box {
+    max-width: 800px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: start;
+    margin: 50px auto auto;
+    
+}
+
+.product-detail-box img {
+    max-width: 280px;
+}
+
+.product-detail-box > section {
+    max-width: 500px;
+}
+
+.product-detail-box h6 {
+    font-size: 13px;
+    margin: 5px;
+}
+
+.product-detail-box h1 {
+    margin: 5px;
+}
+
+.product-detail-box .price {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.product-detail-box .price-box {
+    text-align: center;
+}
+.product-description-box {
+    width: 70%;
+    max-width: 1100px;
+    margin: 50px auto 0;
+}
+
+.product-description-box p {
+    text-align: justify;
 }
